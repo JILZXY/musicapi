@@ -1,6 +1,6 @@
-package com
+package com.musicapi
 
-import com.config.DatabaseConfig
+import com.musicapi.config.DatabaseConfig
 import com.routes.configureRouting
 import io.ktor.server.application.*
 import io.ktor.serialization.kotlinx.json.*
@@ -21,7 +21,7 @@ fun main(args: Array<String>) {
 
 fun Application.module() {
     // Inicializar base de datos
-    DatabaseConfig.init()
+    DatabaseConfig.init(environment)
 
     // Configurar plugins
     install(ContentNegotiation) {
