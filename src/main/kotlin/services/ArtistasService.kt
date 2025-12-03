@@ -1,9 +1,9 @@
-package com.services
+package com.musicapi.services
 
-import com.models.ArtistaDTO
-import com.models.CreateArtistaRequest
-import com.models.UpdateArtistaRequest
-import com.repositories.ArtistasRepository
+import com.musicapi.models.ArtistaDTO
+import com.musicapi.models.CreateArtistaRequest
+import com.musicapi.models.UpdateArtistaRequest
+import com.musicapi.repositories.ArtistasRepository
 
 class ArtistasService(private val repository: ArtistasRepository = ArtistasRepository()) {
 

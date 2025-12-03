@@ -1,11 +1,9 @@
 package com.musicapi
 
 import com.musicapi.config.DatabaseConfig
-import com.routes.configureRouting
+import com.musicapi.routes.configureRouting
 import io.ktor.server.application.*
 import io.ktor.serialization.kotlinx.json.*
-import io.ktor.server.engine.*
-import io.ktor.server.netty.*
 import io.ktor.server.plugins.contentnegotiation.*
 import io.ktor.server.plugins.cors.routing.*
 import io.ktor.server.plugins.statuspages.*
@@ -13,11 +11,7 @@ import io.ktor.http.*
 import io.ktor.server.response.*
 import kotlinx.serialization.json.Json
 
-fun main(args: Array<String>) {
-    embeddedServer(Netty, port = 3000, host = "0.0.0.0") {
-        module()
-    }.start(wait = true)
-}
+fun main(args: Array<String>): Unit = io.ktor.server.netty.EngineMain.main(args)
 
 fun Application.module() {
     // Inicializar base de datos

@@ -1,9 +1,9 @@
-package com.services
+package com.musicapi.services
 
-import com.models.CreateTrackRequest
-import com.models.TrackDTO
-import com.models.UpdateTrackRequest
-import com.repositories.TracksRepository
+import com.musicapi.models.CreateTrackRequest
+import com.musicapi.models.TrackDTO
+import com.musicapi.models.UpdateTrackRequest
+import com.musicapi.repositories.TracksRepository
 
 class TracksService(private val repository: TracksRepository = TracksRepository()) {
 

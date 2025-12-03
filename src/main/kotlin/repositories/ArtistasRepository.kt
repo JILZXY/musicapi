@@ -1,9 +1,9 @@
-package com.repositories
+package com.musicapi.repositories
 
-import com.database.Artistas
-import com.models.ArtistaDTO
-import com.models.CreateArtistaRequest
-import com.models.UpdateArtistaRequest
+import com.musicapi.database.Artistas
+import com.musicapi.models.ArtistaDTO
+import com.musicapi.models.CreateArtistaRequest
+import com.musicapi.models.UpdateArtistaRequest
 import org.jetbrains.exposed.sql.ResultRow
 import org.jetbrains.exposed.sql.SqlExpressionBuilder.eq
 import org.jetbrains.exposed.sql.deleteWhere

@@ -1,4 +1,4 @@
-package com.models
+package com.musicapi.models
 import kotlinx.serialization.Serializable
 @Serializable
 data class AlbumDTO(

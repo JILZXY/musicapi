@@ -1,14 +1,14 @@
-package com.routes
+package com.musicapi.routes
 
-import com.models.CreateAlbumRequest
-import com.models.CreateArtistaRequest
-import com.models.CreateTrackRequest
-import com.models.UpdateAlbumRequest
-import com.models.UpdateArtistaRequest
-import com.models.UpdateTrackRequest
-import com.services.AlbumesService
-import com.services.ArtistasService
-import com.services.TracksService
+import com.musicapi.models.CreateAlbumRequest
+import com.musicapi.models.CreateArtistaRequest
+import com.musicapi.models.CreateTrackRequest
+import com.musicapi.models.UpdateAlbumRequest
+import com.musicapi.models.UpdateArtistaRequest
+import com.musicapi.models.UpdateTrackRequest
+import com.musicapi.services.AlbumesService
+import com.musicapi.services.ArtistasService
+import com.musicapi.services.TracksService
 import io.ktor.http.*
 import io.ktor.server.application.*
 import io.ktor.server.request.*

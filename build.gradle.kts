@@ -4,11 +4,16 @@ plugins {
     alias(libs.plugins.kotlin.plugin.serialization)
 }
 
-group = "com"
+group = "com.musicapi"
 version = "0.0.1"
 
 application {
     mainClass = "io.ktor.server.netty.EngineMain"
+}
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_21
+    targetCompatibility = JavaVersion.VERSION_21
 }
 
 kotlin {
