@@ -1,5 +1,5 @@
 package com.models
-
+import kotlinx.serialization.Serializable
 @Serializable
 data class TrackDTO(
     val id: String,

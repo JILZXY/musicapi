@@ -1,5 +1,5 @@
 package com.models
-
+import kotlinx.serialization.Serializable
 @Serializable
 data class ArtistaDTO(
     val id: String,

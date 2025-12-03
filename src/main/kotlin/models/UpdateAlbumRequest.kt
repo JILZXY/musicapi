@@ -1,5 +1,5 @@
 package com.models
-
+import kotlinx.serialization.Serializable
 @Serializable
 data class UpdateAlbumRequest(
     val title: String? = null,
