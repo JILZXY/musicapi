@@ -1,6 +1,9 @@
 package com.services
 
 import com.models.AlbumDTO
+import com.models.CreateAlbumRequest
+import com.models.UpdateAlbumRequest
+import com.repositories.AlbumesRepository
 
 class AlbumesService(private val repository: AlbumesRepository = AlbumesRepository()) {
 

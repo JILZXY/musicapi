@@ -1,7 +1,9 @@
 package com.services
 
 import com.models.ArtistaDTO
+import com.models.CreateArtistaRequest
 import com.models.UpdateArtistaRequest
+import com.repositories.ArtistasRepository
 
 class ArtistasService(private val repository: ArtistasRepository = ArtistasRepository()) {
 

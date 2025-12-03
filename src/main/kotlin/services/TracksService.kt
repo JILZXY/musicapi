@@ -1,6 +1,9 @@
 package com.services
 
+import com.models.CreateTrackRequest
 import com.models.TrackDTO
+import com.models.UpdateTrackRequest
+import com.repositories.TracksRepository
 
 class TracksService(private val repository: TracksRepository = TracksRepository()) {
 
