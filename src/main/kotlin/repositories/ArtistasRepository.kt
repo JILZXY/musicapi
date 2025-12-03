@@ -1,10 +1,16 @@
 package com.repositories
 
+import com.database.Artistas
 import com.models.ArtistaDTO
 import com.models.CreateArtistaRequest
 import com.models.UpdateArtistaRequest
 import org.jetbrains.exposed.sql.ResultRow
+import org.jetbrains.exposed.sql.SqlExpressionBuilder.eq
+import org.jetbrains.exposed.sql.deleteWhere
+import org.jetbrains.exposed.sql.insert
+import org.jetbrains.exposed.sql.selectAll
 import org.jetbrains.exposed.sql.transactions.transaction
+import org.jetbrains.exposed.sql.update
 import java.time.Instant
 import java.util.UUID
 
@@ -28,7 +34,8 @@ class ArtistasRepository {
     }
 
     fun findById(id: String): ArtistaDTO? = transaction {
-        Artistas.select { Artistas.id eq UUID.fromString(id) }
+        Artistas.selectAll()
+            .where{ Artistas.id eq UUID.fromString(id) }
             .map { toArtistaDTO(it) }
             .singleOrNull()
     }

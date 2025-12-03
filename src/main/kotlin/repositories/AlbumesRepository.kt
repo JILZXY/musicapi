@@ -35,7 +35,8 @@ class AlbumesRepository {
     }
 
     fun findById(id: String): AlbumDTO? = transaction {
-        Albumes.select { Albumes.id eq UUID.fromString(id) }
+        Albumes.selectAll()
+            .where { Albumes.id eq UUID.fromString(id) }
             .map { toAlbumDTO(it) }
             .singleOrNull()
     }

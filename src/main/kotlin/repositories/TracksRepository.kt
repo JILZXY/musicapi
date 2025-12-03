@@ -1,10 +1,16 @@
 package com.repositories
 
+import com.database.Tracks
 import com.models.CreateTrackRequest
 import com.models.TrackDTO
 import com.models.UpdateTrackRequest
 import org.jetbrains.exposed.sql.ResultRow
+import org.jetbrains.exposed.sql.SqlExpressionBuilder.eq
+import org.jetbrains.exposed.sql.deleteWhere
+import org.jetbrains.exposed.sql.insert
+import org.jetbrains.exposed.sql.selectAll
 import org.jetbrains.exposed.sql.transactions.transaction
+import org.jetbrains.exposed.sql.update
 import java.time.Instant
 import java.util.UUID
 
@@ -29,7 +35,8 @@ class TracksRepository {
     }
 
     fun findById(id: String): TrackDTO? = transaction {
-        Tracks.select { Tracks.id eq UUID.fromString(id) }
+        Tracks.selectAll()
+            .where{ Tracks.id eq UUID.fromString(id) }
             .map { toTrackDTO(it) }
             .singleOrNull()
     }
