@@ -1,5 +1,6 @@
 package com
 
+import com.routes.configureRouting
 import io.ktor.server.application.*
 
 fun main(args: Array<String>) {
